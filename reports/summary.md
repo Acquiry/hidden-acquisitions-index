@@ -1,18 +1,18 @@
-# Source check, 2026-11-29T23:28:46Z
+# Source check, 2026-12-06T23:46:29Z
 
 Sources checked: 1700 (1278 distinct URLs)
 
 | Result | All | Core deals |
 |---|---|---|
-| exact | 1497 | 557 |
+| exact | 1499 | 557 |
 | near | 39 | 20 |
-| not_found | 118 | 106 |
+| not_found | 116 | 106 |
 | blocked | 46 | 23 |
 | gone | 0 | 0 |
 | error | 0 | 0 |
 | no_quote | 0 | 0 |
 
-Exact via archive copy: 189
+Exact via archive copy: 165
 
 - exact: quote appears word for word (after normalising spaces, quote marks and dashes).
 - near: 95%+ similar; needs a human look.
